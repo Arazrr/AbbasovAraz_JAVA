@@ -36,61 +36,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000000000422" />
-      <entry key="M2" value="1.0000006568599564" />
-      <entry key="M5" value="1.0190005214616287" />
-      <entry key="M10" value="1.8438323511831616" />
-      <entry key="M15" value="4.618319106770233" />
-      <entry key="M30" value="20.53275143768739" />
-      <entry key="H1" value="60.84271883236481" />
-      <entry key="H2" value="154.74410516383037" />
-      <entry key="H4" value="334.09101121353194" />
-      <entry key="D1" value="833.7768783283717" />
-      <entry key="W1" value="1004.4480693484419" />
+      <entry key="MS100" value="1.3413712853981423" />
+      <entry key="MS500" value="2.9875807802420375" />
+      <entry key="S2" value="5.18473344765135" />
+      <entry key="S5" value="6.241269443905398" />
+      <entry key="S10" value="7.147323050323189" />
+      <entry key="S30" value="8.964054028598664" />
+      <entry key="S60" value="9.833091604901796" />
+      <entry key="M2" value="10.373202089837251" />
+      <entry key="M5" value="10.755795685465113" />
+      <entry key="M10" value="11.684141983607034" />
+      <entry key="M15" value="14.452446598909576" />
+      <entry key="M30" value="30.279629721889428" />
+      <entry key="H1" value="70.5002562146924" />
+      <entry key="H2" value="164.32122954312484" />
+      <entry key="H4" value="343.6391752919728" />
+      <entry key="D1" value="843.5899031478308" />
+      <entry key="W1" value="1014.4159088107847" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="7.292130604618457E-215" />
-      <entry key="S10" value="8.53939728822735E-108" />
-      <entry key="S30" value="2.0439757638315252E-36" />
-      <entry key="S60" value="1.4297779088133784E-18" />
-      <entry key="M2" value="1.2060996448557287E-9" />
-      <entry key="M5" value="3.278364403583766E-4" />
-      <entry key="M10" value="0.03168873524215872" />
-      <entry key="M15" value="0.18232782505450232" />
-      <entry key="M30" value="1.4878343936425245" />
-      <entry key="H1" value="6.093072657976049" />
-      <entry key="H2" value="16.87603133297632" />
-      <entry key="H4" value="34.83210906081027" />
-      <entry key="D1" value="77.865200531553" />
-      <entry key="W1" value="91.45034262518479" />
+      <entry key="S5" value="1.5352445649354876E-216" />
+      <entry key="S10" value="1.2390498637809092E-108" />
+      <entry key="S30" value="1.0740626066222609E-36" />
+      <entry key="S60" value="1.036443208546611E-18" />
+      <entry key="M2" value="1.026884629475543E-9" />
+      <entry key="M5" value="3.0740619192628853E-4" />
+      <entry key="M10" value="0.03068545722113516" />
+      <entry key="M15" value="0.17845884583682237" />
+      <entry key="M30" value="1.4719638969738231" />
+      <entry key="H1" value="6.060488606454884" />
+      <entry key="H2" value="16.83084669121155" />
+      <entry key="H4" value="34.78544728224369" />
+      <entry key="D1" value="77.84780586066897" />
+      <entry key="W1" value="91.4474238429788" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="4.8828124999999995E-4" />
-      <entry key="MS500" value="0.21763764082403103" />
-      <entry key="S2" value="0.6830201283771977" />
-      <entry key="S5" value="0.8585654364377537" />
-      <entry key="S10" value="0.9265880618903709" />
-      <entry key="S30" value="0.9749048557222403" />
-      <entry key="S60" value="0.9873727035533861" />
-      <entry key="M2" value="0.9936669493921378" />
-      <entry key="M5" value="1.0167473191211185" />
-      <entry key="M10" value="1.8729422226914885" />
-      <entry key="M15" value="4.795735273719048" />
-      <entry key="M30" value="22.008672402047324" />
-      <entry key="H1" value="66.91738014671323" />
-      <entry key="H2" value="171.59694797807228" />
-      <entry key="H4" value="368.8991665307342" />
-      <entry key="D1" value="911.6327870673098" />
-      <entry key="W1" value="1095.8968369176887" />
+      <entry key="MS100" value="1.2288552607044565" />
+      <entry key="MS500" value="2.791774151327902" />
+      <entry key="S2" value="5.0871921730813625" />
+      <entry key="S5" value="6.192719628129397" />
+      <entry key="S10" value="7.111911691393313" />
+      <entry key="S30" value="8.941536633271264" />
+      <entry key="S60" value="9.819028402730032" />
+      <entry key="M2" value="10.365279531221667" />
+      <entry key="M5" value="10.75265071197414" />
+      <entry key="M10" value="11.711810567336848" />
+      <entry key="M15" value="14.625750765776989" />
+      <entry key="M30" value="31.739633237776363" />
+      <entry key="H1" value="76.54234481836092" />
+      <entry key="H2" value="181.12890621688513" />
+      <entry key="H4" value="378.40067912071726" />
+      <entry key="D1" value="921.4284156575923" />
+      <entry key="W1" value="1105.8617571289267" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -110,11 +110,13 @@
     "Application.Practice09_Main.executor": "Run",
     "Application.Practice10_Main.executor": "Run",
     "Application.Practice11_Main.executor": "Run",
+    "Application.Practice12_Main.executor": "Run",
     "Application.Task1GeometryInheritance.executor": "Run",
     "Application.Task1WrapperAndAutoboxingMemory.executor": "Run",
     "Application.Task2ArrayListCapacityAndDynamicGrowth.executor": "Run",
     "Application.Task2BankingHierarchy.executor": "Run",
     "Application.Task2QuadraticEquation.executor": "Run",
+    "Application.Task3GeometryCanvasAndStats.executor": "Run",
     "Application.Task3NumericalCalculusAndRootPolymorphism.executor": "Run",
     "Application.Task4MatrixOperatorPipeline.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
